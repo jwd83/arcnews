@@ -67,7 +67,8 @@ h1 {
 
 .page-title,
 .page-url,
-.snapshot-summary {
+.snapshot-summary,
+.disclosure {
   margin: 0;
 }
 
@@ -127,4 +128,11 @@ button:disabled {
   background: rgba(255, 250, 242, 0.95);
   color: var(--ink);
   border: 1px solid var(--line);
+}
+
+.disclosure {
+  margin-top: 12px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--ink-soft);
 }
