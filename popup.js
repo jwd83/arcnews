@@ -65,7 +65,7 @@ function normalizePageUrl(rawUrl) {
 }
 
 function buildHistoryUrl(url) {
-  return `https://web.archive.org/web/*/${encodeURIComponent(url)}`;
+  return `https://web.archive.org/web/*/${url}`;
 }
 
 async function getCurrentTab() {
@@ -168,3 +168,4 @@ openHistoryBtn.addEventListener("click", async () => {
 });
 
 void init();
+
