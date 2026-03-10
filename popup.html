@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ArcNews</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <div class="masthead">
+        <p class="eyebrow">Wayback access</p>
+        <h1>ArcNews</h1>
+        <p id="status" class="status">Checking the current page...</p>
+      </div>
+
+      <section class="summary" aria-label="Current page">
+        <p class="label">Current page</p>
+        <p id="page-title" class="page-title">-</p>
+        <p id="page-url" class="page-url">-</p>
+      </section>
+
+      <section class="snapshot" aria-label="Latest archive">
+        <p class="label">Latest snapshot</p>
+        <p id="snapshot-summary" class="snapshot-summary">Looking for the newest archived copy.</p>
+      </section>
+
+      <div class="actions">
+        <button id="open-latest" class="primary" disabled>Open latest snapshot</button>
+        <button id="open-history" class="secondary" disabled>View archive history</button>
+      </div>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

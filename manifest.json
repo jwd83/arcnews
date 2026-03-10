@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "ArcNews",
+  "version": "0.1.0",
+  "description": "Open the latest Wayback Machine snapshot or archive history for the current page.",
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://archive.org/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "ArcNews",
+    "default_popup": "popup.html"
+  }
+}

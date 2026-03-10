@@ -1,0 +1,130 @@
+:root {
+  color-scheme: light;
+  --paper: #f6efe2;
+  --ink: #26150e;
+  --ink-soft: #5b4336;
+  --accent: #8c2f23;
+  --line: rgba(65, 37, 25, 0.16);
+  --shadow: rgba(52, 23, 12, 0.16);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 360px;
+  background:
+    radial-gradient(circle at top left, rgba(217, 119, 6, 0.18), transparent 42%),
+    linear-gradient(180deg, #efe4d0 0%, var(--paper) 58%, #f8f3ea 100%);
+  color: var(--ink);
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+}
+
+.panel {
+  padding: 18px;
+}
+
+.masthead {
+  margin-bottom: 14px;
+}
+
+.eyebrow,
+.label {
+  margin: 0 0 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 29px;
+  line-height: 1;
+  letter-spacing: 0.02em;
+}
+
+.status {
+  margin: 10px 0 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+.summary,
+.snapshot {
+  margin-bottom: 12px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(255, 250, 242, 0.96), rgba(250, 242, 230, 0.92));
+  box-shadow: 0 10px 24px -18px var(--shadow);
+}
+
+.page-title,
+.page-url,
+.snapshot-summary {
+  margin: 0;
+}
+
+.page-title {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.page-url,
+.snapshot-summary {
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  word-break: break-word;
+}
+
+.actions {
+  display: grid;
+  gap: 8px;
+}
+
+button {
+  appearance: none;
+  width: 100%;
+  border: 0;
+  border-radius: 999px;
+  padding: 12px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease, opacity 120ms ease;
+}
+
+button:hover:enabled {
+  transform: translateY(-1px);
+}
+
+button:focus-visible {
+  outline: 2px solid rgba(140, 47, 35, 0.35);
+  outline-offset: 2px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.primary {
+  background: linear-gradient(180deg, #9d3d2f 0%, var(--accent) 100%);
+  color: #fff8f1;
+  box-shadow: 0 14px 22px -18px rgba(111, 33, 24, 0.75);
+}
+
+.secondary {
+  background: rgba(255, 250, 242, 0.95);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
